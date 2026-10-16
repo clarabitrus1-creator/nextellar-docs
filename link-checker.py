@@ -9,6 +9,8 @@ import re
 from pathlib import Path
 from collections import defaultdict
 
+import utils.transport
+import utils.session
 # Colors for output
 class Colors:
     RESET = '\033[0m'
